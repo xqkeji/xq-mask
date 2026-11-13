@@ -37,7 +37,7 @@
     "Mask"
   ],
   "author": "xqkeji.cn",
-  "license": "AGPL-3.0",
+  "license": "AGPL-3.0-only",
   "homepage": "https://xqkeji.cn/demo/xq-mask",
   "dependencies": {
     "@popperjs/core": "^2.11.6",
